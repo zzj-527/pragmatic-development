@@ -1,4 +1,4 @@
-**# Pragmatic Development
+# Pragmatic Development
 
 面向 AI 编程助手的务实开发 Skill，以实际业务需求为核心，交付正确、简洁、可运行、易维护的代码。
 
